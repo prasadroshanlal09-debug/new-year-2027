@@ -390,7 +390,7 @@ document.getElementById("finalBtn")
             fireworksShow();
 
             document.getElementById("finalBtn")
-                .textContent = "Happy New Year Taniya! 🎉";
+                .textContent = "Happy New Year ANJANAA! 🎉";
 
         } else {
 
