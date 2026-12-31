@@ -1,4 +1,3 @@
-
 // ==================================
 // SURPRISE BUTTON
 // ==================================
@@ -391,7 +390,7 @@ document.getElementById("finalBtn")
             fireworksShow();
 
             document.getElementById("finalBtn")
-                .textContent = "Happy New Year Anjanaa! 🎉";
+                .textContent = "Happy New Year Taniya! 🎉";
 
         } else {
 
